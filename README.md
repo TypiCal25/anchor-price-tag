@@ -1,4 +1,4 @@
-# Anchor Cost Estimation
+# Anchor Price Tag
 
 A Visual Studio Code extension that calculates and displays the **on-chain rent cost** for `#[account]` structs in [Anchor](https://www.anchor-lang.com/) (Solana) programs — right in your editor.
 
@@ -85,8 +85,8 @@ Where:
 ### From Source
 
 ```bash
-git clone https://github.com/TypiCal25/anchor-cost-estimation.git
-cd anchor-cost-estimation
+git clone https://github.com/TypiCal25/anchor-price-tag.git
+cd anchor-price-tag
 pnpm install
 pnpm run compile
 ```
