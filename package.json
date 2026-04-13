@@ -1,0 +1,38 @@
+{
+  "name": "anchor-cost-estimation",
+  "displayName": "Anchor Cost Estimation",
+  "description": "Shows on-chain rent cost for #[account] structs in Anchor programs",
+  "version": "0.1.0",
+  "publisher": "anchor-cost-estimation",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [
+    "onLanguage:rust"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "Anchor Cost Estimation",
+      "properties": {
+        "anchorCostEstimation.solPrice": {
+          "type": "number",
+          "default": 0,
+          "description": "SOL price in USD. Set to 0 to hide USD estimates."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "pnpm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0"
+  },
+  "packageManager": "pnpm@10.20.0"
+}
